@@ -1,0 +1,20 @@
+{
+    "resume_summary": "Priya Sharma is a B.Tech graduate in Information Technology from XYZ Engineering College with a foundational skill set in Python, HTML, CSS, JavaScript, and SQL. As a fresher, she has demonstrated practical application through academic projects including an Online Shopping Website and a Weather Application.",
+    "key_strengths": [
+        "Relevant educational background with a B.Tech in Information Technology",
+        "Foundational knowledge of both front-end and back-end web technologies (HTML, CSS, JavaScript, Python, SQL)",
+        "Hands-on project experience showcasing practical application development skills"
+    ],
+    "missing_skills": [
+        "Modern front-end frameworks (e.g., React, Angular)",
+        "Backend frameworks (e.g., Django, Flask, Node.js)",
+        "Version control tools (e.g., Git, GitHub)",
+        "Cloud platforms or deployment experience (e.g., AWS, Heroku)"
+    ],
+    "improvement_suggestions": [
+        "Include specific details and metrics about the features implemented in the projects",
+        "Add a section for certifications or internships to strengthen the profile as a fresher",
+        "Mention familiarity with version control systems like Git",
+        "Highlight any database management experience using SQL within the projects"
+    ]
+}

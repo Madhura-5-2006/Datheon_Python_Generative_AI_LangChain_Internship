@@ -1,0 +1,6 @@
+Name: Priya Sharma
+Email: priya@example.com
+Education: B.Tech AIML
+Skills: Python, Machine Learning, SQL
+Experience: Fresher
+Projects: Chatbot, Image Classifier

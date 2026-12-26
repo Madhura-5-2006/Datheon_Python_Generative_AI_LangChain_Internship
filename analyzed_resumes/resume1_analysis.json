@@ -1,0 +1,19 @@
+{
+    "resume_summary": "Priya Sharma is a Fresher with a B.Tech in AIML, possessing foundational technical skills in Python, Machine Learning, and SQL, along with practical project experience in building a Chatbot and an Image Classifier.",
+    "key_strengths": [
+        "Relevant educational background in Artificial Intelligence and Machine Learning (B.Tech AIML)",
+        "Core programming and database skills including Python and SQL",
+        "Practical application of machine learning through projects like an Image Classifier and Chatbot"
+    ],
+    "missing_skills": [
+        "Cloud platforms (AWS, Azure, GCP)",
+        "Data visualization tools (Tableau, PowerBI)",
+        "Version control systems (Git, GitHub)",
+        "MLOps and model deployment frameworks (Flask, Docker)"
+    ],
+    "improvement_suggestions": [
+        "Add details, metrics, and technologies used for the Chatbot and Image Classifier projects",
+        "Include links to GitHub repositories or live demos of the projects",
+        "Highlight coursework, certifications, or internships related to AIML to strengthen the profile for entry-level roles"
+    ]
+}

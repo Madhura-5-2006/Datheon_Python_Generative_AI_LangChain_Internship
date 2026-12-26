@@ -1,0 +1,16 @@
+{
+    "Name": "Rahul Patil",
+    "Email": "rahul@example.com",
+    "Phone": "9876543210",
+    "Education": "B.Tech Computer Science",
+    "College": "ABC Engineering College",
+    "Skills": [
+        "Python",
+        "Java",
+        "SQL",
+        "HTML",
+        "CSS"
+    ],
+    "Experience": "Fresher",
+    "Projects": "Student Management System, Portfolio Website"
+}

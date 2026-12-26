@@ -1,0 +1,22 @@
+{
+    "resume_summary": "Rahul Patil is a Computer Science B.Tech graduate from ABC Engineering College with foundational programming skills in Python and Java, web development basics in HTML and CSS, and practical project experience as a fresher.",
+    "key_strengths": [
+        "Relevant educational background with a B.Tech in Computer Science",
+        "Core programming knowledge in Python and Java",
+        "Database familiarity with SQL",
+        "Practical project experience including a Student Management System and Portfolio Website"
+    ],
+    "missing_skills": [
+        "Version control systems (e.g., Git, GitHub)",
+        "Modern frontend frameworks (e.g., React, Angular)",
+        "Backend frameworks (e.g., Django, Flask, Spring Boot)",
+        "Cloud platforms (e.g., AWS, Azure, GCP)",
+        "Containerization tools (e.g., Docker)"
+    ],
+    "improvement_suggestions": [
+        "Include specific metrics or technologies used in the academic projects to demonstrate depth of knowledge",
+        "Add a professional summary or objective statement tailored to target job roles",
+        "Highlight coursework, certifications, or extracurricular achievements relevant to software development",
+        "Add links to live project demos or GitHub repositories"
+    ]
+}

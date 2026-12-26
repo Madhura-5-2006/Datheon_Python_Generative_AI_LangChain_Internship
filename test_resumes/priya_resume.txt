@@ -1,0 +1,11 @@
+Name: Priya Sharma
+Email: priya@example.com
+Phone: 9876543210
+
+Education: B.Tech Information Technology
+College: XYZ Engineering College
+
+Skills: Python, HTML, CSS, JavaScript, SQL
+
+Experience: Fresher
+Projects: Online Shopping Website, Weather Application

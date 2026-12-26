@@ -1,0 +1,5 @@
+Name: Amit Patil
+Education: BCA
+Skills: Java, HTML, CSS
+Experience: 1 year
+Projects: Portfolio Website

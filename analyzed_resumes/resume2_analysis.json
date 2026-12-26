@@ -1,0 +1,24 @@
+{
+    "resume_summary": "Amit Patil is an entry-level professional with a BCA degree and 1 year of experience. He possesses foundational technical skills in Java, HTML, and CSS, and has demonstrated his abilities through a Portfolio Website project.",
+    "key_strengths": [
+        "Foundational education in Computer Applications (BCA)",
+        "Practical experience of 1 year",
+        "Core programming knowledge in Java",
+        "Web development basics with HTML and CSS",
+        "Hands-on project experience with a Portfolio Website"
+    ],
+    "missing_skills": [
+        "JavaScript",
+        "Database management (SQL, MongoDB)",
+        "Version control (Git/GitHub)",
+        "Front-end frameworks (React, Angular)",
+        "Backend frameworks (Spring Boot, Node.js)"
+    ],
+    "improvement_suggestions": [
+        "Add JavaScript and modern frameworks to complement HTML and CSS for full-stack web development capability.",
+        "Include specific metrics, achievements, and responsibilities in the 1 year of experience section.",
+        "Expand the projects section by adding more complex applications beyond a basic portfolio website.",
+        "Mention familiarity with developer tools such as Git, GitHub, and database technologies.",
+        "Format the resume with clear headings and quantifiable project outcomes to increase impact."
+    ]
+}
