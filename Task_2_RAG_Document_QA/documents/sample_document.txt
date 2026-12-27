@@ -1,0 +1,19 @@
+Artificial Intelligence and Machine Learning
+
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines capable of performing tasks that normally require human intelligence.
+
+Machine Learning (ML) is a subset of Artificial Intelligence. It allows computers to learn patterns from data and make predictions without being explicitly programmed for every task.
+
+There are three major types of Machine Learning:
+
+1. Supervised Learning: The model learns from labelled training data. Examples include classification and regression.
+
+2. Unsupervised Learning: The model identifies patterns in unlabelled data. Examples include clustering and dimensionality reduction.
+
+3. Reinforcement Learning: An agent learns by interacting with an environment and receiving rewards or penalties.
+
+Deep Learning is a subset of Machine Learning that uses artificial neural networks with multiple layers.
+
+Natural Language Processing (NLP) enables computers to understand, interpret and generate human language.
+
+Applications of AI include healthcare, agriculture, education, banking, transportation and robotics.
