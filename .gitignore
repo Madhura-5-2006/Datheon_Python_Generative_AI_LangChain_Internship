@@ -1,5 +1,7 @@
-.venv/
-**/.env
-**/vector_db/
-**/__pycache__/
+.env
+*.env
+vector_db/
+__pycache__/
 *.pyc
+.venv/
+venv/
